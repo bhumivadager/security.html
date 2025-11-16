@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Network Security — </title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">NS</div>
+      <div>
+        <h1>Network Security (blog)</h1>
+        <p class="lead">Quick concepts, friendly examples, and a small interactive quiz to practice.</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card"><h3>Firewall</h3><p>Acts like a gatekeeper blocking unsafe traffic.</p>A firewall is a security system that protects your computer or network from unwanted access. It works like a security guard that checks all incoming and outgoing data and only allows safe information to pass through. Firewalls help block hackers, harmful websites, and suspicious programs from entering your system. They can be hardware devices or software installed on your computer. In simple words, a firewall keeps your online world safe by filtering and controlling network traffic.<p></div>
+      <div class="card"><h3>Encryption</h3><p>Makes your data unreadable to attackers.</p><p>Encryption is a method of protecting data by converting it into a secret code so that no one else can read it. When you send a message, encryption scrambles the information using a special key, and only someone with the correct key can turn it back into the original message. This helps keep your data safe from hackers, especially when banking online, shopping, or chatting. In simple words, encryption makes your information secret, safe, and readable only by the right person.</p></div>
+      <div class="card"><h3>Authentication</h3><p>Verifies identity using passwords or biometrics.</p><p>Authentication is the process of checking who you are before giving you access to a system or website. It makes sure that only the right person can log in or use certain services. Common examples include passwords, OTP codes, fingerprints, and face unlock. When you enter the correct information, the system confirms your identity and lets you in. In simple words, authentication is like a digital ID check that keeps your accounts safe from unauthorized users.</p></div>
+      <div class="card"><h3>VPN</h3><p>Creates a private tunnel to protect your data.</p><p>A VPN (Virtual Private Network) is a tool that protects your online privacy by creating a secure, private tunnel for your internet connection. When you use a VPN, your real location and IP address are hidden, and all your data is encrypted, making it difficult for hackers or websites to track you. People use VPNs to stay safe on public Wi-Fi, access restricted content, and keep their online activities private. In simple words, a VPN keeps you safe, hidden, and secure while browsing the internet.</p></div>
+      <div class="card"><h3>Updates</h3><p>Fixes security holes in apps and OS.</p><p>Updates are improvements released for your apps, software, or operating system to make them safer and better. They fix security gaps, remove bugs, and add new features that protect your device from hackers or malware. Keeping your phone, laptop, and applications updated ensures that you always have the latest protection. In simple words, updates work like regular health checkups for your device, keeping it secure and running smoothly.</p></div>
+      <div class="card"><h3>Backup</h3><p>Protects your files from loss or ransomware.</p><p>Backups are copies of important data stored in a safe place so that information is not lost during accidents, cyber-attacks, or system failures. They help protect files from threats like ransomware or hardware crashes. Regular backups ensure that even if the original data is damaged or deleted, it can be quickly restored. Backups can be stored on external drives, cloud storage, or secure servers. Keeping updated and multiple copies of data is one of the best ways to ensure information safety and business continuity.</p></div>
+    </div>
+
+    <div class="main">
+      <div class="left panel">
+        <h2>How attacks commonly happen</h2>
+        <ol>
+          <li>Attacker finds a weak point (easy password).</li>
+          <li>Tries to get in (phishing or malware).</li>
+          <li>Steals or damages data.</li>
+        </ol>
+
+        <h3>Friendly Demo — Encryption Example</h3>
+        <input id="plain" placeholder="Type a message" />
+        <button onclick="fakeEncrypt()">Encrypt</button>
+        <button onclick="fakeDecrypt()">Decrypt</button>
+        <div id="codeOut" class="code">Encrypted message will appear here.</div>
+      </div>
+
+      <aside class="right panel">
+        <h3>Quiz</h3>
+        <div id="qText"></div>
+        <div id="opts"></div>
+        <button onclick="nextQ()">Next Question</button>
+        <div id="qResult"></div>
+      </aside>
+    </div>
+
+    <footer>
+      <p>Made with ❤️ for learning.</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
